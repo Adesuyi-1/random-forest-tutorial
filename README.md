@@ -478,7 +478,7 @@ If you use this tutorial in your research, teaching, or project, please cite:
 @misc{adesuyi2024randomforest,
   author = {Adesuyi, Adeoti},
   title = {Beyond the Black Box: Advanced Random Forest Tutorial},
-  year = {2024},
+  year = {2025},
   publisher = {GitHub},
   journal = {GitHub repository},
   howpublished = {\url{https://github.com/Adesuyi-1/random-forest-tutorial}},
